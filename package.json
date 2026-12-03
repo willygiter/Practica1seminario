@@ -1,0 +1,24 @@
+{
+  "name": "expense-tracker-clean-arch",
+  "version": "1.0.0",
+  "description": "Personal expense tracker and monthly category budget monitor built with Clean Architecture in Node.js.",
+  "type": "module",
+  "main": "src/infrastructure/cli/index.js",
+  "scripts": {
+    "start": "node src/infrastructure/cli/index.js",
+    "test": "node --test tests/**/*.test.js",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "deps:check": "depcruise src --config .dependency-cruiser.cjs"
+  },
+  "author": "Roy Willians Cayo Berrios",
+  "license": "MIT",
+  "devDependencies": {
+    "@eslint/js": "^9.39.1",
+    "dependency-cruiser": "^17.3.6",
+    "eslint": "^9.39.1",
+    "globals": "^16.5.0",
+    "prettier": "^3.7.4"
+  }
+}
